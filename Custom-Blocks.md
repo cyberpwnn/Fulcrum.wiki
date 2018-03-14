@@ -15,7 +15,7 @@ content:
     hard-wood: # Define the block id 
       render-mode: ALL # See RenderModes below
       name: 'Hard Wood' # Set the block name (visible to players)
-      sounds: # Define sounds referenced in this file (under sounds section) for block sounds
+      sounds: # Define sounds referenced in this file (under sounds section) for sounds
         break: material-hardwood
         place: material-hardwood
         step: material-hardwood-step
