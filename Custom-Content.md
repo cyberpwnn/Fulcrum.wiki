@@ -59,12 +59,12 @@ public class YourPlugin extends JavaPlugin
 That's It!
 
 ```
-Registering Fulcrum
+Registering YourPlugin
  Registering 2 Sounds
  Registering Sounds PASS 1
-  Registered Plugin Sound: fulcrum.material.hardwood v:0.8 p:1.0 r:12 s:Hard Wood
+  Registered Plugin Sound: yourplugin.material.hardwood v:0.8 p:1.0 r:12 s:Hard Wood
  Registering Sounds PASS 2
-  Registered Plugin Sound: fulcrum.material.hardwood.step v:0.3 p:1.2 r:12 s:Hard Wood
+  Registered Plugin Sound: yourplugin.material.hardwood.step v:0.3 p:1.2 r:12 s:Hard Wood
  Registering 1 Blocks
   Registered BLOCK hard_wood to 0
 1 of 1561 total predicates generated (0% Utilization)
@@ -88,18 +88,18 @@ Zipping plugins\Fulcrum\temp\assets\minecraft\models\block\hard_wood.json
 Zipping plugins\Fulcrum\temp\assets\minecraft\models\item\diamond_hoe.json
 Zipping plugins\Fulcrum\temp\assets\minecraft\models\item\diamond_hoe_super.json
 Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\silent.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\deckwood_run3.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\wood_walk1.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\wood_walk10.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\wood_walk11.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\wood_walk2.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\wood_walk3.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\wood_walk4.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\wood_walk5.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\wood_walk6.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\wood_walk7.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\wood_walk8.ogg
-Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\fulcrum\wood\wood_walk9.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\deckwood_run3.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\wood_walk1.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\wood_walk10.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\wood_walk11.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\wood_walk2.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\wood_walk3.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\wood_walk4.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\wood_walk5.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\wood_walk6.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\wood_walk7.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\wood_walk8.ogg
+Zipping plugins\Fulcrum\temp\assets\minecraft\sounds\yourplugin\wood\wood_walk9.ogg
 Zipping plugins\Fulcrum\temp\assets\minecraft\sounds.json
 Zipping plugins\Fulcrum\temp\assets\minecraft\textures\blocks\hard_wood.png
 Zipping plugins\Fulcrum\temp\assets\minecraft\textures\blocks\mob_spawner.png
