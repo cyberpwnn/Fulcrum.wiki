@@ -12,7 +12,7 @@ No, this is not a fully abstracted super hd over the top packet api. Dont expect
 ##### Send Packets
 ```java
 a.sendPacket(Object packet, Player p) // Send a packet to a player
-a.sendPacket(Object packet, Location l) // Send packets to players in view of L (view distance)
+a.sendPacket(Object packet, Location l) // Send packets to players in view
 a.sendPacket(Object packet, Chunk c) // Or use chunks if you cant get a location
 a.sendPacket(Object packet) // Send it to everyone
 sendPacket(World world, Object packet) // Send to all in world
@@ -89,7 +89,8 @@ FastChunk chunk = Fulcrum.faster(slowChunk);
 FastBlock block = Fulcrum.faster(slowBlock);
 // or just FastChunk c = world.getChunkAt(0, 0);
 
-block.setType(Material.GLASS); // Fast Block, Chunk, and World all implement Bukkit's interfaces. Queued via the adapter
+// Fast Block, Chunk, and World all implement Bukkit's interfaces. Queued via the adapter
+block.setType(Material.GLASS); 
 ```
 
 ##### Other Stuff
