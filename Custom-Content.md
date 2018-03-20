@@ -1,9 +1,7 @@
 Create custom content using fulcrum!
 
-## Registry
-You need to setup a few things for fulcrum to manage content for you
-
-NOTE: **You do NOT need to depend on fulcrum unless you intend to use it before the server has finished starting up**
+## Add Fulcrum to your project
+Fulcrum will be required to be a plugin on the server. Set as provided
 
 #### Maven
 ```xml
@@ -14,6 +12,18 @@ NOTE: **You do NOT need to depend on fulcrum unless you intend to use it before 
 ```gradle
 // Fucking later i promise
 ```
+
+## Create Content
+* [Custom Sounds](Custom-Sounds)
+* [Custom Blocks](Custom-Blocks)
+* [Custom Items](Custom-Items)
+* [Custom Inventories](Custom-Inventories)
+* Custom Entities
+* [Custom Recipes](Custom-Recipes)
+* Custom Advancements
+
+## Registry
+You need to setup a few things for fulcrum to manage content for you **You do NOT need to depend on fulcrum unless you intend to use it before the server has finished starting up**
 
 #### In your main plugin class
 ```java
@@ -68,12 +78,3 @@ public class You extends JavaPlugin implements Listener
     }
 }
 ```
-
-## Create Content
-* [Custom Sounds](Custom-Sounds)
-* [Custom Blocks](Custom-Blocks)
-* [Custom Items](Custom-Items)
-* [Custom Inventories](Custom-Inventories)
-* Custom Entities
-* [Custom Recipes](Custom-Recipes)
-* Custom Advancements
