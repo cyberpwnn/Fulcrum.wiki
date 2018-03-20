@@ -58,12 +58,12 @@ public class You extends JavaPlugin implements Listener
         // Shapeless recipes
         e.register(new CustomShapelessRecipe(new ItemSteelIngot())
             .addIngredient(Material.IRON_INGOT)
-            .addIngredient(Material.COAL));
+            .addIngredient(Material.COAL)
             .addIngredient(new ItemPageFragment()));
         
         // Shaped recipes
         e.register(new CustomShapedRecipe(new BlockSteel(), "AAA", "BAB", "AAA")
-            .addIngredient("A", new ItemSteelIngot()));
+            .addIngredient("A", new ItemSteelIngot())
             .addIngredient("B", Material.IRON_INGOT));
     }
 }
