@@ -94,6 +94,6 @@ block.setType(Material.GLASS); // Fast Block, Chunk, and World all implement Buk
 
 ##### Other Stuff
 It can be useful
-```
+```java
 Fulcrum.adapter.applyPhysics(Block someBlock);
 ```
