@@ -90,14 +90,33 @@ setRenderType(BlockRenderType.ALL);
 Requires Textures
 * block_id.png
 
-##### Render Type ALL
+##### Render Type TOP
 Requires Textures
-* block_id.png
+* block_id_top.png
+* block_id_side.png
 
-##### Render Type ALL
+##### Render Type TOP_BOTTOM
 Requires Textures
-* block_id.png
+* block_id_top.png
+* block_id_bottom.png
+* block_id_side.png
 
-##### Render Type ALL
+##### Render Type PILLAR
 Requires Textures
-* block_id.png
+* block_id_side.png
+* block_id_end.png
+
+##### Render Type PEDISTAL
+Requires Textures
+* block_id_top.png
+* block_id_bottom.png
+* block_id_pillar.png
+
+##### Render Type MANUAL
+Requires Textures
+* block_id_up.png
+* block_id_down.png
+* block_id_north.png
+* block_id_south.png
+* block_id_east.png
+* block_id_west.png
