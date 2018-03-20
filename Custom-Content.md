@@ -18,7 +18,7 @@ Fulcrum will be required to be a plugin on the server. Set as provided
 ```
 
 #### Gradle
-```gradle
+```
 Figure it out ^
 ```
 
