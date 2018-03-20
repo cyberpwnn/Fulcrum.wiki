@@ -19,7 +19,7 @@ Fulcrum will be required to be a plugin on the server. Set as provided
 
 #### Gradle
 ```gradle
-// Fucking later i promise
+Figure it out ^
 ```
 
 ## Create Content
