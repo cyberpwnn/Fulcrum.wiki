@@ -86,33 +86,33 @@ You can use multiple textures or new model types
 setRenderType(BlockRenderType.ALL);
 ```
 
-##### Render Type ALL
+#### Render Type ALL
 Requires Textures
 * block_id.png
 
-##### Render Type TOP
+#### Render Type TOP
 Requires Textures
 * block_id_top.png
 * block_id_side.png
 
-##### Render Type TOP_BOTTOM
+#### Render Type TOP_BOTTOM
 Requires Textures
 * block_id_top.png
 * block_id_bottom.png
 * block_id_side.png
 
-##### Render Type PILLAR
+#### Render Type PILLAR
 Requires Textures
 * block_id_side.png
 * block_id_end.png
 
-##### Render Type PEDISTAL
+#### Render Type PEDESTAL
 Requires Textures
 * block_id_top.png
 * block_id_bottom.png
 * block_id_pillar.png
 
-##### Render Type MANUAL
+#### Render Type MANUAL
 Requires Textures
 * block_id_up.png
 * block_id_down.png
