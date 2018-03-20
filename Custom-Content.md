@@ -5,7 +5,16 @@ Fulcrum will be required to be a plugin on the server. Set as provided
 
 #### Maven
 ```xml
-<!-- Fucking later i promise -->
+<repository>
+  <id>volmit</id>
+  <url>http://nexus.volmit.com/content/repositories/volmit</url>
+</repository>
+<dependency>
+  <groupId>com.volmit</groupId>
+  <artifactId>Fulcrum</artifactId>
+  <version>PICK A VERSION</version>
+  <scope>provided</scope>
+</dependency>
 ```
 
 #### Gradle
