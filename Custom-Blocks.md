@@ -75,7 +75,7 @@ public class MyCustomBlock extends CustomBlock
     @Override
     public void onCancelDig(Player player, Block block)
     {
-    // Someone decided to stop digging it
+        // Someone decided to stop digging it
     }
 }
 ```
