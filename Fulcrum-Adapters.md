@@ -47,7 +47,7 @@ sendSystemMessage(String s, Player p) // Ignores hide chat in client
 // Other stuff
 pickup(Entity who, Entity item) // Send pickup effect as WHO picked up ITEM
 sendCrack(Block b, double progress) // Send block crack effect as entity 0
-resetSpawnerRotation(Location block) // Resend tileentity data for spawner to reset it's rotation (or try really hard to)
+resetSpawnerRotation(Location block) // Resend data for spawner rotation
 
 // Resource packs
 sendResourcePackPacket(Player p, String url, byte[] hash)
