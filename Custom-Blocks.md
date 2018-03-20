@@ -24,25 +24,25 @@ public class MyCustomBlock extends CustomBlock
 {
     public MyCustomBlock()
     {
-    super("block_id");
+        super("block_id");
 
-    // Give it a name
-    setName("My Custom Block");
+        // Give it a name
+        setName("My Custom Block");
 
-    // Stack size is 64 by default
-    setStackSize(16);
+        // Stack size is 64 by default
+        setStackSize(16);
 
-    // Use MultiCustomSound
-    setSound(new MyCoolSound());
+        // Use MultiCustomSound
+        setSound(new MyCoolSound());
+    
+        // Yes you can do this even when its placed
+        setEnchanted(true);
 
-    // Yes you can do this even when its placed
-    setEnchanted(true);
+        // What tool is effective against it?
+        setToolType(ToolType.PICKAXE);
 
-    // What tool is effective against it?
-    setToolType(ToolType.PICKAXE);
-
-    // If the tool is lower than this it wont drop
-    setMinimumToolLevel(ToolLevel.STONE);
+        // If the tool is lower than this it wont drop
+        setMinimumToolLevel(ToolLevel.STONE);
 
         // Hard as stone
         setHardness(1.5);
